@@ -1,7 +1,7 @@
 ############################################################
 # Dockerfile that contains SteamCMD
 ############################################################
-FROM debian:bookworm-slim
+FROM debian:trixie-slim
 
 LABEL maintainer="donimax@mdoni.de"
 ARG PUID=1000
